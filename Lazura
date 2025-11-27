@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Police MDT - Web Version</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0b1e33;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #102942;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      border-bottom: 3px solid #1f4e78;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background-color: #132b45;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+    h2 {
+      color: #4aa3ff;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      background-color: #1f4e78;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #4aa3ff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #1a3350;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #3b5b7a;
+    }
+    th, td {
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #1f4e78;
+    }
+  </style>
+</head>
+<body>
+  <header>POLICE MDT - WEB SYSTEM</header>
+  <div class="container">
+
+    <div class="card">
+      <h2>New Incident Report</h2>
+      <label>Incident Type</label>
+      <select>
+        <option>Theft</option>
+        <option>Assault</option>
+        <option>Traffic Stop</option>
+        <option>Disturbance</option>
+        <option>Investigation</option>
+      </select>
+
+      <label>Location</label>
+      <input type="text" placeholder="Enter address..." />
+
+      <label>Description</label>
+      <textarea rows="4" placeholder="Details..."></textarea>
+
+      <label>Status</label>
+      <select>
+        <option>Open</option>
+        <option>In Progress</option>
+        <option>Closed</option>
+      </select>
+
+      <button>Submit Report</button>
+    </div>
+
+    <div class="card">
+      <h2>Incident List</h2>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Type</th>
+          <th>Location</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>001</td>
+          <td>Traffic Stop</td>
+          <td>Main Street</td>
+          <td>Open</td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+</body>
+</html>
